@@ -1,6 +1,5 @@
-a = input("Enter first value: ")
-b = input("Enter second value: ")
-
+a = 78
+b = 90
 if b > a:
     print(b, "is greater than", a)
 elif a == b:
